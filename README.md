@@ -5403,6 +5403,7 @@ You can see in which language an app is written. Currently there are following l
   </p>
   </details>
 
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Simplenote](https://github.com/Automattic/simplenote-macos) - Simplest way to keep notes. 
 
   **Languages:** <img src='./icons/objective-c-64.png' alt='Objective-C icon' title='Objective-C' height='16'/> Objective-C 
